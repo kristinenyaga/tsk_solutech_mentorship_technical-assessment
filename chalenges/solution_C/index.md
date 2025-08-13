@@ -12,6 +12,7 @@ Please record a 3–4 minute video introducing yourself. Include:
 
 📎 **Paste Video Link: here** 
 
+https://youtu.be/yT3FgPa6aFk
 ---
 
 ## ✅ Step 1: Record Your Video
